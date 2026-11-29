@@ -21,6 +21,11 @@ public partial class BuildInfo : Node
             {Colony.ResourceType.Wood, 15},
             {Colony.ResourceType.Stone, 0}
         },
+        [Colony.BuildType.FarmHouse] = new Dictionary<Colony.ResourceType,int>()
+        {
+            {Colony.ResourceType.Wood, 10},
+            {Colony.ResourceType.Stone, 0}
+        },
         
         
     };
@@ -28,14 +33,16 @@ public partial class BuildInfo : Node
     public static Dictionary<Colony.BuildType, PackedScene> buildScenes = new()
     {
         [Colony.BuildType.House] = GD.Load<PackedScene>("res://Buildings/Scenes/housing.tscn"),
-        [Colony.BuildType.FlourMill] = GD.Load<PackedScene>("res://Buildings/Scenes/workplace.tscn"),
-        [Colony.BuildType.Bakery] = GD.Load<PackedScene>("res://Buildings/Scenes/workplace.tscn")
+        [Colony.BuildType.FlourMill] = GD.Load<PackedScene>("res://Buildings/Scenes/ProdWorkplace.tscn"),
+        [Colony.BuildType.Bakery] = GD.Load<PackedScene>("res://Buildings/Scenes/ProdWorkplace.tscn"),
+        [Colony.BuildType.FarmHouse] = GD.Load<PackedScene>("res://Buildings/Scenes/workplace.tscn"),
     };
 
     public static Dictionary<Colony.BuildType, Colony.Job> buildJobs = new()
     {
         [Colony.BuildType.FlourMill] = Colony.Job.Miller,
         [Colony.BuildType.Bakery] = Colony.Job.Baker,
+        [Colony.BuildType.FarmHouse] = Colony.Job.Baker,
     };
 
     // Recipes

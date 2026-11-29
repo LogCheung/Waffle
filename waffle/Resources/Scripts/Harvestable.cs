@@ -26,7 +26,7 @@ public partial class Harvestable: StaticBody2D, ProductionObject
         MatchType();
     }
 
-    private void MatchType()
+    protected virtual void MatchType()
     {
         switch (productionType)
         {

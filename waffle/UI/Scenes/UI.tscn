@@ -20,12 +20,17 @@ theme_override_constants/separation = 25
 [node name="InputButton" parent="HBoxContainer" unique_id=700396121 instance=ExtResource("2_67pyh")]
 custom_minimum_size = Vector2(60, 40)
 layout_mode = 2
-type = 4
+type = 5
+
+[node name="InputButton5" parent="HBoxContainer" unique_id=1127712527 instance=ExtResource("2_67pyh")]
+custom_minimum_size = Vector2(60, 40)
+layout_mode = 2
+type = 7
 
 [node name="InputButton2" parent="HBoxContainer" unique_id=1755986031 instance=ExtResource("2_67pyh")]
 custom_minimum_size = Vector2(60, 40)
 layout_mode = 2
-type = 1
+type = 4
 
 [node name="InputButton3" parent="HBoxContainer" unique_id=86132811 instance=ExtResource("2_67pyh")]
 custom_minimum_size = Vector2(60, 40)

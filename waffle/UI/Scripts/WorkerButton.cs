@@ -28,11 +28,13 @@ public partial class WorkerButton : Button
             citizen = JobManager.WorkerDict[Colony.Job.Laborer].First();
             citizen.AssignJob(this.jobType,workplace);
             // perhaps in future make it so its the closest unassigned citizen
+            workplace.currentWorkers += 1;
         }
         else
         {
             citizen.AssignJob(Colony.Job.Laborer,workplace);
             citizen = null;
+            workplace.currentWorkers -= 1;
         }
 
         sprite.Frame = ButtonPressed ? 1 : 0;

@@ -36,10 +36,6 @@ public partial class Request
         {
             Drop drop = closestStorage.CreateDrop(resourceType);
             drop.Visible = false;
-
-            // Create fetch task for laborer
-
-            //GD.Print($"Request for {resourceType} fulfilled");
             return;
         }
         return;
@@ -54,7 +50,7 @@ public partial class Request
         sourceObject.RecordTask(newTask);
         drop.taskCreatedForDrop = true;
         JobManager.RequestList.Remove(this);
-        GD.Print($"Request for {resourceType} fulfilled");
+        //GD.Print($"Request for {resourceType} fulfilled");
 
     }
 

@@ -8,9 +8,12 @@ public partial class InputButton : Button
         House,
         FlourMill,
         Bakery,
+        FarmHouse,
 
         // non building inputs
-         SelectHarvest,
+        SelectHarvest,
+        OpenPlants,
+        PlantWheat,
 
     }
     [Export] public Type type;
@@ -22,6 +25,7 @@ public partial class InputButton : Button
         inputNode = (InputNode) GetTree().GetFirstNodeInGroup("INPUTNODE");
         
         Connect(SignalName.Pressed, Callable.From(OnButtonPressed));
+        
     }
 
     private void OnButtonPressed()

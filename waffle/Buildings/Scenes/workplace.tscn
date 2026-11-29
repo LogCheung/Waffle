@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://wgwh2ffop7ap"]
 
-[ext_resource type="Script" uid="uid://ibaa0q216s8l" path="res://Buildings/Scripts/Workplace.cs" id="1_8phm7"]
+[ext_resource type="Script" uid="uid://7655sjcr5aem" path="res://Buildings/Scripts/Workplace.cs" id="1_8phm7"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_67pyh"]
 font_color = Color(0, 0, 0, 1)
@@ -13,7 +13,7 @@ offset_left = -64.0
 offset_top = -65.0
 offset_right = 64.0
 offset_bottom = 63.0
-color = Color(0.9667242, 0.70610124, 0.5570173, 1)
+color = Color(0.8390491, 0.4646188, 0.22502467, 1)
 
 [node name="Label" type="Label" parent="." unique_id=1603201225]
 offset_left = -20.0

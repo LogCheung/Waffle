@@ -93,7 +93,6 @@ public partial class Citizen : CharacterBody2D
                     if (currentTask is DeliverTask)
                     {
                         DeliverTask task = currentTask as DeliverTask;
-                        GD.Print("deliverersrssddgfaf");
                         if (!task.resourceRetrieved)  {
                             task.OnSourceReached();
                             nav.TargetPosition = currentTask.targetPos;

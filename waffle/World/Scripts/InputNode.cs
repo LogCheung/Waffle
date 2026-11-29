@@ -48,8 +48,14 @@ public partial class InputNode : Node
                 DragSelectedArea(resultMethod);
                 dragging = true;
                 break;
+            case InputButton.Type.PlantWheat:
+                resultMethod = () => HarvestTiles(hoverTiles.GetUsedCells());
+                DragSelectedArea(resultMethod);
+                dragging = true;
+                break;
             case InputButton.Type.House:
             case InputButton.Type.FlourMill:
+            case InputButton.Type.FarmHouse:
             case InputButton.Type.Bakery:
                 dragging = false;
                 xDim = BuildSettings.settings[this.type]["xDim"];
@@ -180,6 +186,14 @@ public partial class InputNode : Node
         }
     }
 
+    private void PlantTiles(Array<Vector2I> cells)
+    {
+        foreach(Vector2I cell in cells)
+        {
+            
+        }
+    }
+
     private void CreateBuilding(int xDim, int yDim, Vector2I tile)
     {
         PackedScene scene = GD.Load<PackedScene>("res://Buildings/Scenes/construction.tscn");
@@ -188,8 +202,6 @@ public partial class InputNode : Node
         construction.tiles = hoverTiles.GetUsedCells().ToList();
         construction.inputBuildType = this.type;
         construction.GlobalPosition = tileWorld.MapToLocal(tile) - new Godot.Vector2(32,32);
-
-
 
         buildingNode.AddChild(construction);
     }
