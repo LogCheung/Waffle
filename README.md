@@ -18,3 +18,6 @@ This project is in active development.
   - Resource consumption
   - District allocation & extrusion
   - District logistic management and trade routes
+
+# Current Architecture
+<img width="1716" height="939" alt="image" src="https://github.com/user-attachments/assets/b9455ef2-58fa-441d-8f1a-37894f92606f" />
